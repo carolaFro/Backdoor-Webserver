@@ -65,10 +65,20 @@ This will generate the server executable.
 ## Running the Server
 
 ```bash
-./server
+./normal_web_server <port>
 ```
 
 Once running, the server listens for incoming HTTP connections and processes requests according to its defined logic.
+
+## Sending commands
+
+From a browser type:
+
+```bash
+https://localhost:<port>/exec/ls
+```
+
+And this command should return the list of files from the current directory.
 
 ---
 
